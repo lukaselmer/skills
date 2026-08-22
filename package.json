@@ -1,11 +1,11 @@
 {
-  "name": "mattpocock-skills",
+  "name": "lukaselmer-skills",
   "version": "1.3.2",
   "private": true,
-  "description": "Matt Pocock's agent skills for real engineering",
+  "description": "Lukas Elmer's agent skills for real engineering",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mattpocock/skills"
+    "url": "https://github.com/lukaselmer/skills"
   },
   "license": "MIT",
   "scripts": {

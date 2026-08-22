@@ -1,5 +1,5 @@
 ---
-"mattpocock-skills": patch
+"lukaselmer-skills": patch
 ---
 
-`domain-modeling` and `setup-matt-pocock-skills` now link to Martin Fowler's explanation of a bounded context.
+`domain-modeling` and `setup-lukas-elmer-skills` now link to Martin Fowler's explanation of a bounded context.
