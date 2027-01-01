@@ -9,7 +9,7 @@
     {
       "name": "lukaselmer-skills",
       "source": "./",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "Lukas Elmer's agent skills for real engineering (grilling, spec/ticket flows, TDD, code review, domain modelling and more).",
       "category": "engineering",
       "keywords": [
