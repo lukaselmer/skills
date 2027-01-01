@@ -1,5 +1,47 @@
 # lukaselmer-skills
 
+## 2.0.1
+
+### Patch Changes
+
+- [#1480](https://github.com/mattpocock/skills/pull/1480) [`e8b5b03`](https://github.com/lukaselmer/skills/commit/e8b5b03b815e17fd51f0f57119fecc01928f5c22) Thanks [@mattpocock](https://github.com/mattpocock)! - `ask-lukas` now says three on-ramps merge onto the main flow, matching its On-ramps list.
+
+- [#1605](https://github.com/mattpocock/skills/pull/1605) [`665a2d0`](https://github.com/lukaselmer/skills/commit/665a2d04a818b88e57e5f535f958794134857c25) Thanks [@mattpocock](https://github.com/mattpocock)! - code-review: drop the "Under 400 words" cap from the Standards and Spec sub-agent briefs, which silently dropped findings on large diffs. Thanks @kashman001 ([#1594](https://github.com/mattpocock/skills/issues/1594)).
+
+- [#1629](https://github.com/mattpocock/skills/pull/1629) [`6634aff`](https://github.com/lukaselmer/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb) Thanks [@mattpocock](https://github.com/mattpocock)! - GitLab template: comment on merge requests with `glab mr note create`, since glab deprecates `--message` on bare `glab mr note`. Thanks @akunzai.
+
+- [#1604](https://github.com/mattpocock/skills/pull/1604) [`257dd28`](https://github.com/lukaselmer/skills/commit/257dd28df846e3efef340922a6053963467a3d1f) Thanks [@mattpocock](https://github.com/mattpocock)! - improve-codebase-architecture: refer to the `codebase-design` skill by name rather than as a `/codebase-design` slash command, which harnesses without one can't follow. Thanks @kashman001 ([#1595](https://github.com/mattpocock/skills/issues/1595)).
+
+- [#1652](https://github.com/mattpocock/skills/pull/1652) [`7abba51`](https://github.com/lukaselmer/skills/commit/7abba51febbd2ba636a1b9198192ab673f650af2) Thanks [@mattpocock](https://github.com/mattpocock)! - `improve-codebase-architecture`'s HTML report no longer sets Mermaid's `securityLevel: "loose"`, so it renders with Mermaid's default, strict. The report uses no HTML labels or click handlers. Thanks @kitswas.
+
+- [#1608](https://github.com/mattpocock/skills/pull/1608) [`830563b`](https://github.com/lukaselmer/skills/commit/830563b137a12139f022e76a3cdea95617620e44) Thanks [@mattpocock](https://github.com/mattpocock)! - implement: ask code-review to review all commits made in this session, so it has a fixed point and doesn't stop to ask for one. Thanks @Tsury ([#1606](https://github.com/mattpocock/skills/issues/1606)).
+
+- [#1654](https://github.com/mattpocock/skills/pull/1654) [`a4351dd`](https://github.com/lukaselmer/skills/commit/a4351dd7ce7ab86cc94a183efb05abaccbae2470) Thanks [@mattpocock](https://github.com/mattpocock)! - `implement` calls `tdd` before changing behaviour, instead of "where possible, at pre-agreed seams", which waited on an agreement nothing made. Thanks @AlejandroFuentePinero, @maximumaliens and @fabiandistler.
+
+- [#1642](https://github.com/mattpocock/skills/pull/1642) [`9ea1c1c`](https://github.com/lukaselmer/skills/commit/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280) Thanks [@mattpocock](https://github.com/mattpocock)! - domain-modeling: **qualify** a generic noun with the concept that owns it (**Message Action**, not **Action**) when it would mean two things in one context.
+
+- [#1589](https://github.com/mattpocock/skills/pull/1589) [`7dd7987`](https://github.com/lukaselmer/skills/commit/7dd7987c1ed67ba8703b93955830fc755546ec21) Thanks [@mattpocock](https://github.com/mattpocock)! - README: show how to install one skill at a pinned commit. Thanks @docdownunder.
+
+- [#1602](https://github.com/mattpocock/skills/pull/1602) [`1320975`](https://github.com/lukaselmer/skills/commit/1320975ca8826bf14b81e57e8368199f49b639f0) Thanks [@mattpocock](https://github.com/mattpocock)! - Remove the **`setup-pre-commit`** skill. It sat frozen in `misc/`, and its last step staged and committed every changed file, sweeping unrelated work-in-progress into the commit. Thanks @kashman001 for reporting it ([#1597](https://github.com/mattpocock/skills/issues/1597)). Nothing replaces it. Ask your agent to set up Husky and lint-staged directly, or keep your installed copy.
+
+- [#1612](https://github.com/mattpocock/skills/pull/1612) [`4cf254e`](https://github.com/lukaselmer/skills/commit/4cf254eb8ad1036500595515332f8b3030c25cce) Thanks [@mattpocock](https://github.com/mattpocock)! - Rename the in-progress **`chief-of-staff`** skill to **`ea`**. It's reframed around what you get: an executive assistant you hand anything to, which remembers what it learns, so you never manage its context. Delegating to subagents is how it keeps that context clear. Its Delegate, Remember and After friction sections are unchanged. Invoke it as `/ea`.
+
+- [#1598](https://github.com/mattpocock/skills/pull/1598) [`dc4eb4d`](https://github.com/lukaselmer/skills/commit/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf) Thanks [@mattpocock](https://github.com/mattpocock)! - setup-lukas-elmer-skills: only offer to rename a `CONTEXT.md` that is a glossary, and edit a symlinked `CLAUDE.md`/`AGENTS.md` through its target. Thanks @kashman001.
+
+- [#1616](https://github.com/mattpocock/skills/pull/1616) [`0cf239c`](https://github.com/lukaselmer/skills/commit/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3) Thanks [@mattpocock](https://github.com/mattpocock)! - `setup-lukas-elmer-skills` no longer tells the agent to edit through a symlinked `CLAUDE.md` or `AGENTS.md`, which could change a file outside the repo. Thanks @deniskern for the report.
+
+- [#1580](https://github.com/mattpocock/skills/pull/1580) [`5bcbaba`](https://github.com/lukaselmer/skills/commit/5bcbabacf49c8158152a05ce361e0b5b846dd888) Thanks [@mattpocock](https://github.com/mattpocock)! - `tdd` names a third anti-pattern, mock drift: a boundary mock that behaves in a way the real dependency never would. Thanks @FrankTub.
+
+- [#1603](https://github.com/mattpocock/skills/pull/1603) [`6227b3e`](https://github.com/lukaselmer/skills/commit/6227b3e6ec195c38463dce2f11b1ad15a4c7d383) Thanks [@mattpocock](https://github.com/mattpocock)! - teach: only cite URLs opened this session, so lessons stop linking dead pages and invented anchors. Thanks @mxr576 ([#1599](https://github.com/mattpocock/skills/issues/1599)).
+
+- [#1585](https://github.com/mattpocock/skills/pull/1585) [`8497ce4`](https://github.com/lukaselmer/skills/commit/8497ce434abe59d36dc159ef47d46b4f84912c4f) Thanks [@mattpocock](https://github.com/mattpocock)! - `wayfinder` adds each resolved decision under the map's "Decisions so far" heading, rather than appending it to the end of the map, where it landed under "Out of scope". The tracker docs `setup-lukas-elmer-skills` writes say the same. Thanks @lucasmsoares96.
+
+- [#1621](https://github.com/mattpocock/skills/pull/1621) [`61703f8`](https://github.com/lukaselmer/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b) Thanks [@mattpocock](https://github.com/mattpocock)! - `wayfinder`: when no frontier tickets remain, the agent asks the user how to turn **Not yet specified** into tickets, and the map isn't done until it's empty. Thanks @guywal for the report.
+
+- [#1620](https://github.com/mattpocock/skills/pull/1620) [`58a9c78`](https://github.com/lukaselmer/skills/commit/58a9c78923dc201690c7e39e61d7bde3f393cb5c) Thanks [@mattpocock](https://github.com/mattpocock)! - `wayfinder`: a research ticket always blocks a grilling ticket where its findings are discussed, so a finding is never recorded as a decision the user didn't make. Thanks @adamslowe for the report.
+
+- [#1504](https://github.com/mattpocock/skills/pull/1504) [`349eb10`](https://github.com/lukaselmer/skills/commit/349eb107553f051004ac8fb48323ba4e0e804193) Thanks [@mattpocock](https://github.com/mattpocock)! - `wizard` no longer writes an empty value over a saved `.env` value it can't decode, such as `"pa\$\$word"`, when Enter is pressed at its prompt: it warns and asks for the value again ([#1500](https://github.com/mattpocock/skills/issues/1500)). Thanks to @shuhuNB515.
+
 ## 2.0.0
 
 ### Major Changes
