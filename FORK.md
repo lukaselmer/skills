@@ -47,9 +47,10 @@ git fetch upstream
 git rebase upstream/main
 ```
 
-Conflicts will cluster in the renamed paths and in the files that name the package or the repo. Resolve by keeping upstream's *content* and re-applying the mapping in the table above. Two cases need a human eye:
+Conflicts will cluster in the renamed paths and in the files that name the package or the repo. Resolve by keeping upstream's *content* and re-applying the mapping in the table above. Three cases need a human eye:
 
 - **New upstream skills.** They arrive with no rename applied, which is correct: only the two skills in the table carry a name.
 - **New upstream `CHANGELOG.md` entries.** Keep their `mattpocock/skills` links; only the heading is ours.
+- **New upstream changesets.** They arrive headed `"mattpocock-skills"`, which breaks `changeset version`. Rename the header and the skills in the table; keep the issue links. `npx changeset status` confirms.
 
 After a rebase, re-run `scripts/link-skills.sh` and `claude plugin validate . --strict`.

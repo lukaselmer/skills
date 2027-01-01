@@ -98,7 +98,7 @@ When the installer asks which skills to take, include `setup-lukas-elmer-skills`
 To install one skill exactly as it was at a commit, pin the installer and use the full SHA:
 
 ```bash
-npx skills@1.10.1 add https://github.com/mattpocock/skills/tree/<full-sha>/skills/engineering/domain-modeling --copy
+npx skills@1.10.1 add https://github.com/lukaselmer/skills/tree/<full-sha>/skills/engineering/domain-modeling --copy
 ```
 
 `skills-lock.json` records the commit it came from.
